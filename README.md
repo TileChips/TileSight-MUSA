@@ -56,3 +56,11 @@ python -m pytest -q -rs tests
 `verify_source.py` 核对 `tilesight/`、`scripts/` 和 `workloads/` 的 Python 与 JSON 文件。首次接收时若校验失败，应先核查文件缺失或内容差异。维护者确认有意修改源码后可用 `python verify_source.py --refresh` 重建清单，重新运行测试并一并提交新清单。文件摘要用于检查一致性，不能证明发布者身份。
 
 保留原项目根目录许可证（`LICENSE`）及 TileSight 组件的 MIT 许可与版权声明（`LICENSE.TileSight`）。并入其他项目时请由项目维护者确认许可安排。
+
+## 致谢
+
+感谢以下社区、团队对本项目的支持：
+
+- [tile-ai 社区](https://github.com/tile-ai/) 提供指导和支持。
+- [TileSight](https://github.com/tile-ai/TileSight) 提供重要参考。
+- 摩尔线程团队为开源项目提供技术支持。
